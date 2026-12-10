@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RhOS — Política de Privacidade</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1d1f21; }
+  h2 { margin-top: 2rem; }
+  .data { color: #666; }
+</style>
+</head>
+<body>
+<h1>Política de Privacidade do RhOS</h1>
+<p class="data">Atualizada em 10 de dezembro de 2026.</p>
+
+<p>O RhOS é um sistema pessoal para o Nintendo Switch OLED. Esta página explica o que a função
+<strong>Nuvem (Google Drive)</strong> acessa, o que guarda e como tirar o acesso.</p>
+
+<h2>O que o RhOS acessa na sua Conta do Google</h2>
+<ul>
+  <li><strong>Google Drive, só os arquivos do RhOS</strong> (permissão <code>drive.file</code>): o RhOS cria uma pasta
+      <strong>RhOS</strong> no seu Drive e só vê, cria, edita e exclui os arquivos que ele mesmo criou ali
+      (saves e estados salvos dos jogos de emulador). Ele não vê nenhum outro arquivo do seu Drive.</li>
+  <li><strong>Seu endereço de e-mail</strong> (permissões <code>openid</code> e <code>email</code>): só para mostrar na
+      tela do console qual conta está conectada.</li>
+</ul>
+
+<h2>Para onde vão os dados</h2>
+<ul>
+  <li>Os saves vão direto do console para o <strong>seu</strong> Google Drive. Não existe servidor do RhOS:
+      o desenvolvedor não recebe, não vê e não guarda nenhum dado seu.</li>
+  <li>Nada é vendido, compartilhado com terceiros nem usado para publicidade.</li>
+</ul>
+
+<h2>O que fica guardado no console</h2>
+<ul>
+  <li>O e-mail da conta conectada e um token de acesso do Google, num arquivo que só o usuário do sistema lê.
+      A sua senha do Google nunca passa pelo console: o login é feito no seu celular, no site do Google.</li>
+  <li>O token não aparece em registros (logs) nem na coleta de diagnóstico.</li>
+</ul>
+
+<h2>Como tirar o acesso</h2>
+<ul>
+  <li>No console: aba Emuladores → <strong>Nuvem (Google Drive)</strong> → <strong>Desconectar deste console</strong>
+      (o acesso é revogado no Google e o token é apagado do console).</li>
+  <li>Ou a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>A pasta RhOS do seu Drive continua sua: você pode apagá-la quando quiser.</li>
+</ul>
+
+<h2>Uso Limitado</h2>
+<p>O uso e a transferência, pelo RhOS, de informações recebidas das APIs do Google seguem a
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>,
+incluindo os requisitos de Uso Limitado.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas: abra uma issue em <a href="https://github.com/Rholow/rhos-site/issues">github.com/Rholow/rhos-site</a>.</p>
+
+<hr>
+<h2 lang="en">Privacy Policy (English summary)</h2>
+<p lang="en">RhOS uses the <code>drive.file</code> scope to create and manage only its own "RhOS" folder in the
+user's Google Drive (game saves), and the <code>openid</code>/<code>email</code> scopes only to show which account is
+connected. Data goes directly from the console to the user's own Drive; there is no RhOS server and the developer
+never receives any user data. Nothing is sold or shared. The console stores only the account e-mail and a Google
+token (never the password). Access can be revoked on the console ("Desconectar deste console") or at
+myaccount.google.com/permissions. RhOS's use and transfer of information received from Google APIs adheres to the
+Google API Services User Data Policy, including the Limited Use requirements.</p>
+</body>
+</html>
